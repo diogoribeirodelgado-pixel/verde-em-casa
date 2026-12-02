@@ -1,0 +1,44 @@
+[
+  {
+    "id": "jiboia",
+    "nome": "Jiboia na cesta",
+    "descricao": "Folhagem pendente em um cachepô de palha.",
+    "preco": 175.0,
+    "categoria": "folhagens"
+  },
+  {
+    "id": "ficus",
+    "nome": "Ficus lyrata",
+    "descricao": "Ficus de folhas largas acompanhado de cachepô.",
+    "preco": 120.0,
+    "categoria": "folhagens"
+  },
+  {
+    "id": "lirio",
+    "nome": "Lírio da paz",
+    "descricao": "Planta ornamental de folhas verdes e flores brancas.",
+    "preco": 95.0,
+    "categoria": "folhagens"
+  },
+  {
+    "id": "zamioculca",
+    "nome": "Zamioculca na cerâmica",
+    "descricao": "Folhagem de folhas brilhantes em vaso de cerâmica.",
+    "preco": 155.0,
+    "categoria": "ceramica"
+  },
+  {
+    "id": "costela",
+    "nome": "Costela-de-adão na cerâmica",
+    "descricao": "Planta de folhas recortadas em vaso de cerâmica.",
+    "preco": 175.0,
+    "categoria": "ceramica"
+  },
+  {
+    "id": "cesto",
+    "nome": "Cesto com temperos",
+    "descricao": "Seleção de plantas aromáticas reunidas em um cesto.",
+    "preco": 175.0,
+    "categoria": "temperos"
+  }
+]
