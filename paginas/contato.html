@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato | Verde em Casa</title>
+<link rel="stylesheet" href="../css/estilos.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body>
+<header>
+<h1>Verde em Casa</h1>
+<p>Um pouco de natureza para cada cantinho.</p>
+<nav aria-label="Menu principal"><ul>
+<li><a href="../index.html">Início</a></li>
+<li><a href="produtos.html">Produtos</a></li>
+<li><a href="contato.html" aria-current="page">Contato</a></li>
+</ul></nav>
+</header>
+<main>
+<h2>Fale conosco</h2>
+
+<form id="form-contato">
+<fieldset><legend>Seus dados</legend>
+<p><label for="nome">Nome completo (obrigatório)</label><br><input id="nome" aria-describedby="erro-nome" name="nome" type="text" autocomplete="name" required maxlength="100"><span id="erro-nome" class="erro"></span></p>
+<p><label for="email">E-mail (obrigatório)</label><br><input id="email" aria-describedby="erro-email" name="email" type="email" autocomplete="email" required maxlength="150"><span id="erro-email" class="erro"></span></p>
+<p><label for="telefone">Telefone (opcional)</label><br><input id="telefone" aria-describedby="erro-telefone" name="telefone" type="tel" autocomplete="tel"><span id="erro-telefone" class="erro"></span></p>
+</fieldset>
+<fieldset><legend>Sua mensagem</legend>
+<p><label for="assunto">Assunto</label><br><select id="assunto" name="assunto"><option>Dúvida sobre produtos</option><option>Cuidados com plantas</option><option>Sugestão</option><option>Outro</option></select></p>
+<p><label for="mensagem">Mensagem (obrigatório)</label><br><textarea id="mensagem" aria-describedby="erro-mensagem" name="mensagem" rows="6" cols="40" required maxlength="2000"></textarea><span id="erro-mensagem" class="erro"></span></p>
+</fieldset>
+<p><button type="submit" disabled>Validar mensagem</button> <button type="reset" class="secundario">Limpar formulário</button></p>
+<p id="status-contato" role="status"></p>
+</form>
+<noscript><p>Ative o JavaScript para validar a mensagem.</p></noscript>
+</main>
+<footer>
+<p>Verde em Casa — Cultivando pequenos momentos de bem-estar.</p>
+<p>&copy; 2026 Verde em Casa.</p>
+</footer>
+</body>
+</html>

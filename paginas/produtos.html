@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Produtos | Verde em Casa</title>
+<link href="../css/estilos.css" rel="stylesheet">
+<script src="../js/produtos.js" defer></script>
+</head>
+<body>
+<header>
+<h1>Verde em Casa</h1>
+<p>Um pouco de natureza para cada cantinho.</p>
+<nav aria-label="Menu principal"><ul>
+<li><a href="../index.html">Início</a></li>
+<li><a aria-current="page" href="produtos.html">Produtos</a></li>
+<li><a href="contato.html">Contato</a></li>
+</ul></nav>
+</header>
+<main>
+<h2>Catálogo de produtos</h2>
+<p>Seleção de produtos da Floricultura Esquina Verde, de Curitiba.</p>
+<nav aria-label="Categorias" class="categorias"><ul><li><a href="#folhagens">Plantas ornamentais</a></li><li><a href="#ceramica">Plantas na cerâmica</a></li><li><a href="#temperos">Temperos</a></li></ul></nav>
+<section class="hero">
+  <h2>Gerenciar produtos</h2>
+  <form id="form-produto">
+    <fieldset>
+      <legend>Cadastro e edição</legend>
+      <p>
+        <label for="nome-produto">Nome</label>
+        <input id="nome-produto" maxlength="100" required>
+      </p>
+      <p>
+        <label for="categoria-produto">Categoria</label>
+        <select id="categoria-produto">
+          <option value="folhagens">Plantas ornamentais</option>
+          <option value="ceramica">Plantas na cerâmica</option>
+          <option value="temperos">Temperos</option>
+        </select>
+      </p>
+      <p>
+        <label for="descricao-produto">Descrição</label>
+        <textarea id="descricao-produto" maxlength="500" required></textarea>
+      </p>
+      <p>
+        <label for="preco-produto">Preço (R$)</label>
+        <input type="number" id="preco-produto" min="0.01" max="999999" step="0.01" required>
+      </p>
+      <button id="salvar" type="submit" disabled>Salvar produto</button>
+      <button id="cancelar" class="secundario" type="button" hidden>Cancelar edição</button>
+    </fieldset>
+  </form>
+  <p id="status-produto" role="status">Conectando ao banco de dados...</p>
+</section>
+<div class="filtro" id="filtro-catalogo">
+<label for="busca">Buscar produtos</label>
+<input aria-controls="folhagens ceramica temperos" id="busca" placeholder="Ex.: cerâmica" type="search">
+<p id="resultado-busca" role="status"></p>
+</div>
+<section id="folhagens"><h2>Plantas ornamentais</h2>
+</section>
+<section id="ceramica"><h2>Plantas na cerâmica</h2>
+</section>
+<section id="temperos"><h2>Temperos</h2>
+
+</section>
+<p><a href="contato.html">Entre em contato para tirar suas dúvidas</a>.</p>
+</main>
+<footer>
+<p>Verde em Casa — Cultivando pequenos momentos de bem-estar.</p>
+<p>© 2026 Verde em Casa.</p>
+</footer>
+</body>
+</html>
